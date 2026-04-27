@@ -1,0 +1,12 @@
+# Mencegah eksekusi file PHP di folder upload
+<FilesMatch "\.(php|phtml|php3|php4|php5|php7|phps|pht|inc)$">
+    Require all denied
+</FilesMatch>
+
+# Mencegah listing direktori
+Options -Indexes
+
+# Hanya izinkan file gambar
+<FilesMatch "\.(jpg|jpeg|png|gif|webp)$">
+    Require all granted
+</FilesMatch>
