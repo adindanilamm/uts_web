@@ -61,49 +61,6 @@ uts web programing/
 
 ---
 
-## ⚙️ Cara Instalasi & Menjalankan
-
-### Prasyarat
-
-- [Laragon](https://laragon.org/) (atau XAMPP/WAMP) sudah terinstal
-- PHP ≥ 7.4
-- MySQL / MariaDB
-
-### Langkah-langkah
-
-1. **Clone atau salin** folder proyek ke dalam direktori web server:
-   ```
-   C:\laragon\www\uts web programing\
-   ```
-
-2. **Buat database** — Import file SQL melalui phpMyAdmin atau terminal MySQL:
-   ```sql
-   -- Via phpMyAdmin:
-   -- Buka http://localhost/phpmyadmin → Import → Pilih file db_blog.sql
-
-   -- Via terminal MySQL:
-   mysql -u root < db_blog.sql
-   ```
-
-3. **Konfigurasi koneksi database** (opsional — sesuaikan jika berbeda):
-   
-   Edit file `koneksi.php`:
-   ```php
-   $host     = 'localhost';
-   $user     = 'root';
-   $password = '';        // Sesuaikan jika ada password
-   $database = 'db_blog';
-   ```
-
-4. **Jalankan Laragon** — Pastikan Apache dan MySQL aktif.
-
-5. **Buka di browser:**
-   ```
-   http://localhost/uts%20web%20programing/
-   ```
-
----
-
 ## 🗄️ Struktur Database
 
 Database: **`db_blog`**
@@ -173,12 +130,3 @@ Semua endpoint mengembalikan response dalam format **JSON**.
 | `POST` | `update_kategori.php` | Update data kategori |
 | `POST` | `hapus_kategori.php` | Hapus kategori |
 
----
-
-## 📝 Lisensi
-
-Proyek ini dibuat untuk keperluan **UTS Mata Kuliah Web Programming**.
-
----
-
-<p align="center">Made with ❤️ using PHP & JavaScript</p>
